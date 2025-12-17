@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\Homework5\Homework5\bin\Debug\Homework5.exe.config
+C:\Users\user\source\repos\Homework5\Homework5\bin\Debug\Homework5.exe
+C:\Users\user\source\repos\Homework5\Homework5\bin\Debug\Homework5.pdb
+C:\Users\user\source\repos\Homework5\Homework5\obj\Debug\Homework5.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Homework5\Homework5\obj\Debug\Homework5.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Homework5\Homework5\obj\Debug\Homework5.exe
+C:\Users\user\source\repos\Homework5\Homework5\obj\Debug\Homework5.pdb
+C:\Users\user\source\repos\Homework5\Homework5\obj\Debug\Homework5.exe.config
